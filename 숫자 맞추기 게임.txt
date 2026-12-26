@@ -1,0 +1,77 @@
+num = int(500)
+
+print("""빈이의 동물 맞추기 게임에 오신 것을 환영합니다!!
+<룰 설명>
+1.내가 생각한 동물을 맞추면 되는 쉬운 게임입니다.
+2.매번 힌트가 제공되고 일찍 맞출수록 높은 점수를 얻게 됩니다
+3.맞추는 기회는 7번 입니다
+5.기회를 전부 소진하면 정답은 맞출 기회는 사라지고 답이 공개됩니다
+6.정답을 맞추면 정답이라는 문구가 뜨게됩니다
+""")
+
+answer = int(input("기회1 숫자를 입력하세요 : "))
+
+if answer == num:
+    print("축하합니다 정답입니다")
+elif answer < num :
+    print("제가 생각한 숫자는 그 숫자보다 더 큽니다")
+elif answer > num :
+    print("제가 생각한 숫자는 그 숫자보다 더 작습니다")
+    
+answer = int(input("기회2 숫자를 입력하세요 : "))
+
+if answer == num:
+    print("축하합니다 정답입니다")
+elif answer < num :
+    print("제가 생각한 숫자는 그 숫자보다 더 큽니다")
+elif answer > num :
+    print("제가 생각한 숫자는 그 숫자보다 더 작습니다")
+    
+answer = int(input("기회3 숫자를 입력하세요 : "))
+
+if answer == num:
+    print("축하합니다 정답입니다")
+elif answer < num :
+    print("제가 생각한 숫자는 그 숫자보다 더 큽니다")
+elif answer > num :
+    print("제가 생각한 숫자는 그 숫자보다 더 작습니다")
+    
+answer = int(input("기회4 숫자를 입력하세요 : ") )
+
+if answer == num:
+    print("축하합니다 정답입니다")
+elif answer < num :
+    print("제가 생각한 숫자는 그 숫자보다 더 큽니다")
+elif answer > num :
+    print("제가 생각한 숫자는 그 숫자보다 더 작습니다")
+    
+answer = int(input("기회5 숫자를 입력하세요 : "))
+
+if answer == num:
+    print("축하합니다 정답입니다")
+elif answer < num :
+    print("제가 생각한 숫자는 그 숫자보다 더 큽니다")
+elif answer > num :
+    print("제가 생각한 숫자는 그 숫자보다 더 작습니다")
+    
+answer = int(input("기회6 숫자를 입력하세요 : "))
+
+if answer == num:
+    print("축하합니다 정답입니다")
+elif answer < num :
+    print("제가 생각한 숫자는 그 숫자보다 더 큽니다")
+elif answer > num :
+    print("제가 생각한 숫자는 그 숫자보다 더 작습니다")
+    
+answer = int(input("기회7 숫자를 입력하세요 : "))
+
+if answer == num:
+    print("축하합니다 정답입니다")
+else:
+      print("답은 500이였습니다")
+
+
+
+
+
+
